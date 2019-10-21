@@ -2,11 +2,20 @@
 
 `$('#custom-select').bselect({
 		data : data, 
-		search : true, 
+		search : false, 
 		width : '200px',
 		defaultText : "Select..."
 	});`
 
+
+## jQuery Select box with search
+
+`$('#custom-select').bselect({
+		data : data, 
+		search : false, 
+		width : '200px',
+		defaultText : "Select..."
+	});`
 
 ## jQuery Multi (Multiple) select box
 
