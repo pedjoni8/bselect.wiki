@@ -1,4 +1,4 @@
-jQuery Select box
+## jQuery Select box
 
 `$('#custom-select').bselect({
 		data : data, 
@@ -8,7 +8,7 @@ jQuery Select box
 	});`
 
 
-jQuery Multi (Multiple) select box
+## jQuery Multi (Multiple) select box
 
 `$('#select-box').bselect({
 		data : data, 
